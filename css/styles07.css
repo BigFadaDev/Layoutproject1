@@ -1,0 +1,81 @@
+header {
+    background-color: rgb(240, 176, 15);
+    border: black solid 1px;
+    height: 70px;
+    margin-bottom: 10px;
+}
+.container1 {
+    box-sizing: content-box;
+    display: flex;
+    justify-content: center;
+}
+.botton1 {
+    border: 1px solid black;
+    height: 20px;
+    width: 8%;
+    margin-bottom: 10px;
+    background-color: rgb(222, 104, 163);
+
+    
+}
+.botton2 {
+     border: 1px solid black;
+    height: 20px;
+    width: 8%;
+    margin-bottom: 10px;
+    background-color: rgb(222, 104, 163);
+    margin-left: 6px;
+
+}
+.botton3 {
+  
+     border: 1px solid black;
+    height: 20px;
+    width: 8%;
+    margin-bottom: 10px;
+    background-color: rgb(222, 104, 163);
+    margin-left: 6px;  
+}
+.botton4 {
+
+     border: 1px solid black;
+    height: 20px;
+    width: 8%;
+    margin-bottom: 10px;
+    background-color: rgb(222, 104, 163);
+    margin-left: 6px;
+}
+.container {
+    box-sizing: content-box;
+    display: flex;
+}
+.aside {
+    border: 1px solid black;
+    height: 70px;
+    width: 15%;
+   background-color: rgb(196, 196, 196);
+    margin-right: 4px;
+
+}
+.main {
+    border: 1px solid black;
+    margin-left: 10px;
+    width: 85%;
+    background-color: rgb(10, 232, 158);
+}
+
+.footer {
+    border: solid black 1px;
+    background-color: deepskyblue;
+    height: 70px;
+    padding-left: 10px;
+    margin-top: 10px;
+}
+.container2 {
+    display: flex;
+    flex-direction: row;
+    height: 20px;
+    width: 100%;
+    
+
+}

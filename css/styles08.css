@@ -1,0 +1,112 @@
+header {
+    background-color: rgb(240, 176, 15);
+    border: black solid 1px;
+    height: 150px;
+    margin-bottom: 10px;
+    padding-left: 20px;
+    padding-top: 20px;
+
+}
+
+.logo {
+    border: 1px solid black;
+    height: 50px;
+    margin-top: 10px;
+    width: 50px;
+    padding-left: 10px;
+    background-color: rgb(23, 144, 200);
+}
+
+.text {
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 20px;
+}
+
+.container1 {
+    box-sizing: content-box;
+    display: flex;
+    justify-content: center;
+    height: 70px; 
+    margin-top: 20px;
+
+}
+
+
+.botton1 {
+    border: 1px solid black;
+    width: 8%;
+    margin-bottom: 20px;
+    background-color: rgb(222, 104, 163);
+    
+
+}
+
+.botton2 {
+    border: 1px solid black;
+    
+    width: 8%;
+    margin-bottom: 20px;
+    background-color: rgb(222, 104, 163);
+    margin-left: 6px;
+
+}
+
+.botton3 {
+
+    border: 1px solid black;
+    
+    width: 8%;
+    margin-bottom: 20px;
+    background-color: rgb(222, 104, 163);
+    margin-left: 6px;
+}
+
+.botton4 {
+
+    border: 1px solid black;
+
+    width: 8%;
+    margin-bottom: 20px;
+    background-color: rgb(222, 104, 163);
+    margin-left: 6px;
+}
+
+.container {
+    box-sizing: content-box;
+    display: flex;
+}
+
+.aside {
+    border: 1px solid black;
+    height: 250px;
+    width: 15%;
+    background-color: rgb(196, 196, 196);
+    margin-right: 10pxpx;
+
+}
+
+.main {
+    border: 1px solid black;
+    margin-left: 10px;
+    width: 85%;
+    background-color: rgb(10, 232, 158);
+    height: 250px;
+}
+
+.footer {
+    border: solid black 1px;
+    background-color: deepskyblue;
+    height: 300px;
+    padding-left: 10px;
+    margin-top: 30px;
+}
+
+.container2 {
+    display: flex;
+    flex-direction: row;
+    height: 20px;
+    width: 100%;
+
+
+}
